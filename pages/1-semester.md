@@ -63,6 +63,8 @@ nav_order: 1
 
 
 <!--
+-->
+
 [Варіант 1](https://www.dropbox.com/scl/fi/xm8olv6r44fxsfc8kt55m/1_-_-_-_-01.pdf?rlkey=g2dvyv8zv99iwcnik4ddy6zpp&dl=0)  
 [Варіант 2](https://www.dropbox.com/scl/fi/ds4yh1mm8s7i8mw53g2le/1_-_-_-_-02.pdf?rlkey=2qk0fti49wyj66du9sj5dtu50&dl=0)  
 [Варіант 3](https://www.dropbox.com/scl/fi/f2569k25wuwrdh0yhvoq9/1_-_-_-_-03.pdf?rlkey=a298fczew3x6z9qom8fegy5c4&dl=0)  
@@ -88,5 +90,5 @@ nav_order: 1
 [Варіант 23](https://www.dropbox.com/scl/fi/etcvlyajrqcimp644ojlm/1_-_-_-_-23.pdf?rlkey=ekgyz6outqxp5izmpoj8adddl&dl=0)  
 [Варіант 24](https://www.dropbox.com/scl/fi/066rlu06vfhquagughkv7/1_-_-_-_-24.pdf?rlkey=uft5t0d9pwdeasf3ygltx09nf&dl=0)  
 [Варіант 25](https://www.dropbox.com/scl/fi/8nk8pf1kt7x0j2mb6pj6a/1_-_-_-_-25.pdf?rlkey=gj38c896g2d5wd6rx0shnj9i6&dl=0)  
-
+<!--
 -->
